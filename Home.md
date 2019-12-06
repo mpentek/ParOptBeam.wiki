@@ -12,9 +12,9 @@
 2. Eigen value analysis
 3. Dynamic analysis 
 
-## Details of the input json files/options 
+## [Details of the input json files/options](https://github.com/mpentek/ParOptBeam/wiki/Details-options-of-the-input-parameters-json)
 
-## Details of Output options 
+## [Details of Output options](https://github.com/mpentek/ParOptBeam/wiki/Details-of-the-output-options) 
 
 ## Used cases 
 1. Analysis of tall building under wind loads 
